@@ -136,13 +136,16 @@
   .plate .scrim{ position:absolute; inset:0; background:linear-gradient(90deg, rgba(0,0,0,.06), rgba(0,0,0,.28)); }
 
   /* 用具（縦の一覧・棚っぽくしない） */
-  .kit{ display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:clamp(1.4rem,3vw,2.2rem); margin-top:2.6rem; }
+  .kit{ display:grid; grid-template-columns:repeat(3,1fr); max-width:780px; margin-left:auto; margin-right:auto; gap:clamp(1.4rem,3vw,2.2rem); margin-top:2.6rem; }
   @media (max-width:1000px){ .kit{ grid-template-columns:repeat(2,1fr); } }
   .kititem .ph{ overflow:hidden; aspect-ratio:3/4; background:var(--paper-2); }
   .kititem .ph img{ width:100%; height:100%; object-fit:cover; transition:transform 1.2s ease; }
   .kititem.fit .ph{ background:var(--paper-2); }
   .kititem.fit .ph img{ object-fit:contain; padding:9% 8%; }
   .kititem:hover .ph img{ transform:scale(1.04); }
+  .kititem .ph.swap{ position:relative; background:#fff; }
+  .kititem .ph.swap img.b{ position:absolute; inset:0; opacity:0; background:#fff; transition:opacity .6s ease, transform 1.2s ease; }
+  .kititem:hover .ph.swap img.b{ opacity:1; }
   /* 全長を見せる横長ストリップ（白背景に浮かべる・商品ライトボックス） */
   .longrow{ display:flex; flex-direction:column; gap:1.3rem; margin-top:2.2rem; }
   .longitem{ background:#f6f6f3; border:1px solid rgba(20,20,26,.10); border-radius:4px; padding:1.2rem clamp(1rem,3vw,2.4rem) 1rem; }
@@ -426,6 +429,7 @@
       <div class="kititem rise"><div class="ph"><img src="../images/shiro-obi.jpg" alt="RYU-OH white belt with the Aikikai-approved mark"></div><div class="nm">White belt</div><div class="ds">Add it to your gi. Length by size (size 1: 2.15 m – size 6: 3.15 m). Aikikai-approved mark.</div><div class="pr">+¥660</div><a class="buy" href="https://ryu-oh.stores.jp/items/6a8d2588c774eb268d692743" target="_blank" rel="noopener">Buy</a></div>
       <div class="kititem rise"><div class="ph"><img src="../images/hakama-nathu.jpg" alt="Summer stretch aikido hakama"></div><div class="nm">Summer stretch hakama</div><div class="ds">Springie® fibre, antibacterial finish. Japanese fabric.</div><div class="pr">¥9,000</div><span class="buy soon">Coming soon</span></div>
       <div class="kititem rise"><div class="ph"><img src="../images/obi-usute.jpg" alt="RYU-OH thin belt for wearing under the hakama" style="object-position:center bottom;"></div><div class="nm">Thin belt (for under hakama)</div><div class="ds">Less bulk around the waist under the hakama. (The embroidery shown is a sample.)</div><div class="pr">¥1,230</div><a class="buy" href="https://ryu-oh.stores.jp/items/6a880a7f6a8b0d0528af73fa" target="_blank" rel="noopener">Buy</a></div>
+      <div class="kititem fit rise"><div class="ph swap"><img src="../images/fundoshi-front.jpg" alt="RYU-OH budo fundoshi, front, with waist ties"><img class="b" src="../images/fundoshi-back.jpg" alt="RYU-OH budo fundoshi, back, with a hakama-style back plate"></div><div class="nm">Budo fundoshi</div><div class="ds">Traditional loincloth with a hakama-style back plate (koshi-ita), our own design. Strong waist ties. 100% cotton, one size.</div><div class="pr">¥2,000</div><a class="buy" href="https://ryu-oh.stores.jp/items/6b101496b4f19aa2ae795046" target="_blank" rel="noopener">Buy</a></div>
       <div class="kititem rise"><div class="ph"><img src="../images/jyou-c.jpg" alt="Red oak jo (staff)" style="object-position:center bottom;"></div><div class="nm">Jo (staff)</div><div class="ds">Red oak. 4.2 shaku (about 127 cm).</div><div class="pr">¥2,340</div><a class="buy" href="https://ryu-oh.stores.jp/items/6a87ffc149abed0610f674b6" target="_blank" rel="noopener">Buy</a></div>
       <div class="kititem rise"><div class="ph"><img src="../images/tantou-fit2.jpg" alt="Zelkova tanto (wooden knife)"></div><div class="nm">Tanto (wooden knife)</div><div class="ds">Zelkova (keyaki), light. For tanto-dori practice.</div><div class="pr">¥990</div><a class="buy" href="https://ryu-oh.stores.jp/items/6a8808026cfe5311bc19aa7a" target="_blank" rel="noopener">Buy</a></div>
     </div>
