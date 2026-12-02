@@ -1,0 +1,549 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="RYU-OH official store: aikido gi, hakama, bokken, jo and tanto from Japan. Ships worldwide.">
+<title>RYU-OH — Aikido gear from Japan</title>
+<link rel="alternate" hreflang="ja" href="https://akirameikyou.github.io/ryu-oh/">
+<link rel="alternate" hreflang="en" href="https://akirameikyou.github.io/ryu-oh/en/">
+<style>
+  :root{
+    --paper:#fcfcfb;      /* 清潔な紙白（冷たすぎない） */
+    --paper-2:#f5f5f3;
+    --ink:#15161a;        /* 墨 */
+    --ink-soft:#4d4f57;
+    --ink-faint:#8b8d96;
+    --hair:rgba(21,22,26,.13);
+    --hair-2:rgba(21,22,26,.24);
+    --navy:#1f2a6e;       /* 龍王 紺 */
+    --gold:#a97c3c;       /* 龍王 金 */
+    --deep:#0f1014;       /* 観測記録の地 */
+    --deep-ink:#f0f1f4;
+    --mincho:"Hiragino Mincho ProN","Yu Mincho",YuMincho,"MS PMincho",serif;
+    --gothic:"Hiragino Kaku Gothic ProN","Yu Gothic UI","Yu Gothic","Meiryo",system-ui,sans-serif;
+    --latin:"Optima","Palatino Linotype",Georgia,serif;
+    --wrap:74rem;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{ --paper:#0f1013; --paper-2:#15171c; --ink:#eef0f4; --ink-soft:#b3b8c2; --ink-faint:#71757f;
+      --hair:rgba(238,240,244,.13); --hair-2:rgba(238,240,244,.24); --navy:#9aa3d9; --gold:#cfa25c; --deep:#08090c; --deep-ink:#f0f1f4; }
+  }
+  :root[data-theme="light"]{ --paper:#fcfcfb; --paper-2:#f5f5f3; --ink:#15161a; --ink-soft:#4d4f57; --ink-faint:#8b8d96;
+    --hair:rgba(21,22,26,.13); --hair-2:rgba(21,22,26,.24); --navy:#1f2a6e; --gold:#a97c3c; --deep:#0f1014; --deep-ink:#f0f1f4; }
+  :root[data-theme="dark"]{ --paper:#0f1013; --paper-2:#15171c; --ink:#eef0f4; --ink-soft:#b3b8c2; --ink-faint:#71757f;
+    --hair:rgba(238,240,244,.13); --hair-2:rgba(238,240,244,.24); --navy:#9aa3d9; --gold:#cfa25c; --deep:#08090c; --deep-ink:#f0f1f4; }
+
+  *{ box-sizing:border-box; }
+  .ryuoh{ background:var(--paper); color:var(--ink); font-family:var(--gothic); line-height:1.9; letter-spacing:.02em; -webkit-font-smoothing:antialiased; overflow-x:hidden; }
+  .ryuoh img{ display:block; max-width:100%; }
+  .wrap{ max-width:var(--wrap); margin:0 auto; padding:0 7vw; }
+  h1,h2,h3{ font-family:var(--mincho); font-weight:400; letter-spacing:.08em; text-wrap:balance; margin:0; }
+  .eyebrow{ font-family:var(--latin); text-transform:uppercase; letter-spacing:.42em; font-size:.64rem; color:var(--gold); }
+  .ensub{ font-family:var(--latin); font-style:italic; letter-spacing:.06em; font-size:.75rem; color:var(--ink-faint); margin:.5rem 0 0; }
+  .vtext{ writing-mode:vertical-rl; text-orientation:upright; font-family:var(--mincho); letter-spacing:.3em; }
+
+  /* nav */
+  nav.bar{ position:sticky; top:0; z-index:40; background:color-mix(in srgb,var(--paper) 85%,transparent); backdrop-filter:blur(10px); border-bottom:1px solid var(--hair); }
+  nav.bar .row{ max-width:var(--wrap); margin:0 auto; padding:.65rem 7vw; display:flex; align-items:center; gap:1.5rem; }
+  .bm{ display:flex; align-items:center; gap:.55rem; text-decoration:none; color:var(--ink); }
+  .bm img{ height:30px; width:auto; }
+  .bm .tt{ font-family:var(--mincho); font-size:1.1rem; letter-spacing:.34em; }
+  nav.bar .links{ margin-left:auto; display:flex; gap:1.5rem; align-items:center; }
+  nav.bar a.lk{ color:var(--ink-soft); text-decoration:none; font-size:.8rem; letter-spacing:.16em; }
+  nav.bar a.lk:hover{ color:var(--ink); }
+  .btn{ font-family:var(--gothic); font-size:.8rem; letter-spacing:.2em; padding:.6rem 1.35rem; border:1px solid var(--navy); background:var(--navy); color:#fff; text-decoration:none; cursor:pointer; transition:.25s; display:inline-block; }
+  @media (prefers-color-scheme:dark){ .btn:not(.ghost){ color:#0f1013; } }
+  :root[data-theme="dark"] .btn:not(.ghost){ color:#0f1013; }
+  :root[data-theme="light"] .btn:not(.ghost){ color:#fff; }
+  .btn:hover{ filter:brightness(1.1); }
+  .btn.ghost{ background:transparent; color:var(--ink); border-color:var(--navy); }
+  .btn.ghost:hover{ background:var(--navy); color:#fff; filter:none; }
+  a:focus-visible,.btn:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible{ outline:2px solid var(--gold); outline-offset:3px; }
+  @media (max-width:760px){ nav.bar a.lk{ display:none; } }
+
+  /* HERO — 全面写真 */
+  .hero{ position:relative; height:92svh; min-height:520px; overflow:hidden; }
+  .hero img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center; }
+  .hero .scrim{ position:absolute; inset:0; background:linear-gradient(180deg, rgba(12,12,16,.28) 0%, rgba(12,12,16,0) 30%, rgba(12,12,16,.12) 70%, rgba(12,12,16,.42) 100%); }
+  .hero .copy{ position:absolute; right:8vw; top:12%; color:#fff; text-shadow:0 2px 24px rgba(0,0,0,.4); }
+  .hero .copy .vtext{ font-size:clamp(1.5rem,4vw,2.5rem); line-height:2.4; letter-spacing:.32em; height:auto; }
+  .hero .foot{ position:absolute; left:8vw; bottom:8%; color:#fff; text-shadow:0 2px 20px rgba(0,0,0,.5); }
+  .hero .foot .en{ font-family:var(--latin); letter-spacing:.4em; text-transform:uppercase; font-size:.66rem; opacity:.9; }
+  .hero .foot .ja{ font-family:var(--mincho); font-size:1.05rem; letter-spacing:.14em; margin-top:.3rem; }
+  .scrollcue{ position:absolute; left:50%; bottom:3%; transform:translateX(-50%); color:#fff; font-family:var(--latin); font-size:.6rem; letter-spacing:.4em; text-transform:uppercase; opacity:.85; }
+  .scrollcue::after{ content:""; display:block; width:1px; height:38px; margin:10px auto 0; background:#fff; opacity:.7; }
+
+  /* 語りの帯 */
+  .creed{ text-align:center; padding:clamp(4rem,9vw,7rem) 0; }
+  .creed .lead{ font-family:var(--mincho); font-size:clamp(1.4rem,3.4vw,2rem); line-height:2.2; letter-spacing:.12em; max-width:34rem; margin:1rem auto 0; }
+  .creed .creed-sub{ font-family:var(--mincho); color:var(--ink-soft); font-size:clamp(1.05rem,2.4vw,1.35rem); letter-spacing:.16em; margin:1rem auto 0; }
+  .creed .marks{ display:flex; gap:2.4rem; justify-content:center; flex-wrap:wrap; margin-top:2.6rem; color:var(--ink-faint); font-size:.76rem; letter-spacing:.14em; }
+  .creed .marks span{ position:relative; padding-left:1.4rem; }
+  .creed .marks span::before{ content:""; position:absolute; left:0; top:.55em; width:.5rem; height:.5rem; border:1px solid var(--gold); border-radius:50%; }
+
+  section{ position:relative; }
+  .band{ padding:clamp(4rem,9vw,7.5rem) 0; }
+
+  /* editorial 2カラム（写真＝一幅の絵） */
+  .ed{ display:grid; grid-template-columns:1fr 1fr; gap:clamp(2rem,5vw,4.5rem); align-items:center; }
+  .ed.rev .art{ order:2; }
+  .art{ position:relative; }
+  .art img{ width:100%; height:auto; box-shadow:0 30px 60px -30px rgba(0,0,0,.35); }
+  .art img.cut{ box-shadow:none; filter:drop-shadow(0 20px 26px rgba(20,20,26,.22)); }
+  .gallery .gmain{ aspect-ratio:4/3; background:var(--paper-2); display:flex; align-items:center; justify-content:center; overflow:hidden; box-shadow:0 30px 60px -30px rgba(0,0,0,.35); }
+  .gallery .gmain img{ width:100%; height:100%; object-fit:contain; box-shadow:none; }
+  .gthumbs{ display:flex; gap:.55rem; margin-top:.7rem; flex-wrap:wrap; }
+  .gthumbs img{ width:60px; height:60px; object-fit:cover; cursor:pointer; border:1px solid var(--hair); opacity:.6; transition:.2s; box-shadow:none; }
+  .gthumbs img.on{ opacity:1; border-color:var(--navy); }
+  .gthumbs img:hover{ opacity:1; }
+  .art .cap{ position:absolute; top:1rem; left:-1rem; }
+  .art .cap .vtext{ font-size:1rem; letter-spacing:.28em; color:var(--ink-soft); background:var(--paper); padding:.6rem .2rem; }
+  .txt .eyebrow{ display:block; margin-bottom:.9rem; }
+  .txt h2{ font-size:clamp(1.7rem,3.8vw,2.4rem); line-height:1.5; }
+  .txt p.desc{ color:var(--ink-soft); margin:1.1rem 0 0; max-width:30rem; }
+  .price{ font-family:var(--gothic); font-weight:600; font-size:clamp(2rem,4.6vw,2.7rem); letter-spacing:.01em; font-variant-numeric:tabular-nums; margin:1.6rem 0 .2rem; }
+  .price .was{ font-family:var(--gothic); font-size:.9rem; color:var(--ink-faint); text-decoration:line-through; margin-right:.7rem; }
+  .price small{ font-family:var(--gothic); font-size:.85rem; color:var(--ink-faint); letter-spacing:.06em; margin-left:.5rem; }
+  .subnote{ color:var(--ink-soft); font-size:.85rem; margin:0 0 1.4rem; }
+  @media (max-width:800px){ .ed{ grid-template-columns:1fr; } .ed.rev .art{ order:0; } }
+
+  /* サイズ表＋寸法図 */
+  .sizewrap{ display:grid; grid-template-columns:1.4fr 1fr; gap:2rem; align-items:start; margin-top:1rem; }
+  table.size{ width:100%; border-collapse:collapse; font-variant-numeric:tabular-nums; }
+  table.size th,table.size td{ text-align:left; padding:.5rem .4rem; border-top:1px solid var(--hair); font-weight:400; font-size:.82rem; }
+  table.size th{ font-family:var(--latin); text-transform:uppercase; font-size:.62rem; letter-spacing:.14em; color:var(--ink-faint); }
+  table.size td.n{ color:var(--ink-soft); }
+  .diagram{ border:1px solid var(--hair); padding:1rem; }
+  .diagram .dgm-ph{ aspect-ratio:4/3; display:grid; place-content:center; border:1px dashed var(--hair-2); color:var(--ink-faint); }
+  .diagram .dgm-ph .vtext{ font-size:1.05rem; color:var(--ink-faint); letter-spacing:.3em; }
+  .diagram svg{ width:100%; height:auto; color:var(--ink); display:block; }
+  .diagram svg .dim{ stroke:var(--gold); }
+  .diagram svg .dimt text{ fill:var(--gold); font-family:var(--latin); font-size:26px; font-weight:600; }
+  .diagram .lg{ font-size:.7rem; color:var(--ink-soft); letter-spacing:.08em; margin-top:.6rem; line-height:1.8; }
+  .diagram .lg b{ color:var(--gold); font-weight:400; font-family:var(--latin); margin-right:.35em; }
+  .obibtn{ display:block; margin-top:.8rem; padding:.65rem .8rem; border:1px solid var(--navy); border-radius:4px; color:var(--navy); text-decoration:none; text-align:center; font-family:var(--gothic); font-size:.82rem; letter-spacing:.14em; line-height:1.5; transition:.2s; }
+  .obibtn small{ display:block; font-size:.72rem; letter-spacing:.04em; font-variant-numeric:tabular-nums; }
+  .obibtn:hover{ background:var(--navy); color:var(--paper); }
+  @media (max-width:560px){ .sizewrap{ grid-template-columns:1fr; } }
+
+  /* 全面写真の間（額装） */
+  .plate{ position:relative; height:82svh; min-height:440px; overflow:hidden; }
+  .plate img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .plate .line{ position:absolute; right:8vw; top:50%; transform:translateY(-50%); display:flex; flex-direction:column; align-items:center; gap:1rem; }
+  .plate .line .vtext{ font-size:clamp(1.3rem,3.4vw,2rem); letter-spacing:.34em; color:#fff; text-shadow:0 2px 22px rgba(0,0,0,.5); height:auto; max-height:60svh; }
+  .plate .line .peng{ color:#fff; font-family:var(--latin); font-style:italic; font-size:.72rem; letter-spacing:.12em; text-shadow:0 2px 18px rgba(0,0,0,.6); opacity:.92; }
+  .plate .scrim{ position:absolute; inset:0; background:linear-gradient(90deg, rgba(0,0,0,.06), rgba(0,0,0,.28)); }
+
+  /* 用具（縦の一覧・棚っぽくしない） */
+  .kit{ display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:clamp(1.4rem,3vw,2.2rem); margin-top:2.6rem; }
+  @media (max-width:1000px){ .kit{ grid-template-columns:repeat(2,1fr); } }
+  .kititem .ph{ overflow:hidden; aspect-ratio:3/4; background:var(--paper-2); }
+  .kititem .ph img{ width:100%; height:100%; object-fit:cover; transition:transform 1.2s ease; }
+  .kititem.fit .ph{ background:var(--paper-2); }
+  .kititem.fit .ph img{ object-fit:contain; padding:9% 8%; }
+  .kititem:hover .ph img{ transform:scale(1.04); }
+  /* 全長を見せる横長ストリップ（白背景に浮かべる・商品ライトボックス） */
+  .longrow{ display:flex; flex-direction:column; gap:1.3rem; margin-top:2.2rem; }
+  .longitem{ background:#f6f6f3; border:1px solid rgba(20,20,26,.10); border-radius:4px; padding:1.2rem clamp(1rem,3vw,2.4rem) 1rem; }
+  .longitem .lph{ display:flex; align-items:center; justify-content:center; }
+  .longitem .lph img{ width:100%; height:auto; max-height:158px; object-fit:contain; filter:drop-shadow(0 7px 11px rgba(20,20,26,.22)); }
+  .longitem .lcap{ display:flex; justify-content:space-between; align-items:baseline; gap:.6rem 1.4rem; flex-wrap:wrap; margin-top:.85rem; padding-top:.85rem; border-top:1px solid rgba(20,20,26,.10); }
+  .longitem .lnm{ font-family:var(--mincho); font-size:1.05rem; letter-spacing:.06em; color:#16171c; }
+  .longitem .lds{ font-size:.78rem; color:#565b66; flex:1; min-width:12rem; }
+  .longitem .lpr{ font-family:var(--gothic); font-weight:600; font-size:1rem; color:#16171c; letter-spacing:.04em; font-variant-numeric:tabular-nums; }
+  .kititem .nm{ font-family:var(--mincho); font-size:1.1rem; letter-spacing:.06em; margin-top:.9rem; }
+  .kititem .ds{ font-size:.8rem; color:var(--ink-soft); margin-top:.2rem; }
+  .kititem .pr{ font-family:var(--gothic); font-weight:600; font-size:1rem; color:var(--ink); letter-spacing:.03em; font-variant-numeric:tabular-nums; margin-top:.45rem; }
+  .buy{ display:inline-block; margin-top:.7rem; font-family:var(--gothic); font-size:.72rem; letter-spacing:.16em; color:var(--navy); text-decoration:none; border-bottom:1px solid var(--hair-2); padding-bottom:2px; transition:.2s; }
+  .buy:hover{ border-color:var(--navy); }
+  .buy.soon{ color:#9a9ea9; border-color:transparent; cursor:default; letter-spacing:.14em; }
+  .longitem .buy{ margin-top:0; flex-basis:100%; }
+  .orderguide{ display:flex; flex-direction:column; gap:1.1rem; margin:2rem 0 0; max-width:40rem; }
+  .orderguide .og{ display:flex; gap:1rem; align-items:flex-start; }
+  .orderguide .ogn{ flex:none; width:1.9rem; height:1.9rem; border-radius:50%; border:1px solid var(--navy); color:var(--navy); font-family:var(--gothic); font-size:.85rem; display:flex; align-items:center; justify-content:center; }
+  .orderguide .og b{ font-family:var(--mincho); font-size:1.02rem; }
+  .orderguide .og p{ color:var(--ink-soft); font-size:.85rem; margin:.25rem 0 0; line-height:1.7; }
+  .orderguide .og a{ color:var(--navy); }
+  .shishu-cta{ display:flex; flex-wrap:wrap; align-items:center; gap:.9rem 1.4rem; justify-content:space-between; margin-top:1.3rem; padding:1rem 1.2rem; border:1px solid var(--hair-2); border-left:3px solid var(--navy); background:var(--paper-2); border-radius:4px; }
+  .shishu-cta b{ font-family:var(--mincho); font-size:1rem; letter-spacing:.04em; }
+  .shishu-cta p{ color:var(--ink-soft); font-size:.82rem; margin:.25rem 0 0; max-width:25rem; line-height:1.65; }
+  .shishu-cta .btn{ flex:none; }
+  @media (max-width:720px){ .kit{ grid-template-columns:1fr 1fr; } }
+
+  /* 観測記録（深い地） */
+  .obs{ background:var(--deep); color:var(--deep-ink); }
+  .obs .eyebrow{ color:var(--gold); }
+  .obs .band{ display:grid; grid-template-columns:1.1fr .9fr; gap:clamp(2rem,5vw,4rem); align-items:center; }
+  .obs h2{ color:var(--deep-ink); font-size:clamp(1.7rem,4vw,2.4rem); line-height:1.5; }
+  .obs .intro{ color:#b7bdca; max-width:30rem; margin:1.1rem 0 0; font-size:.96rem; }
+  .obs .art img{ box-shadow:0 30px 70px -30px rgba(0,0,0,.7); }
+  .kiroku dl{ display:grid; grid-template-columns:8rem 1fr; margin:2rem 0 0; }
+  .kiroku dt,.kiroku dd{ padding:.72rem .1rem; border-top:1px solid rgba(255,255,255,.13); margin:0; font-size:.9rem; }
+  .kiroku dt{ color:#8f95a4; letter-spacing:.12em; }
+  .kiroku dd{ color:var(--deep-ink); }
+  .kiroku .note{ margin-top:1.3rem; color:#7f8593; font-size:.76rem; letter-spacing:.08em; }
+  @media (max-width:800px){ .obs .band{ grid-template-columns:1fr; } .kiroku dl{ grid-template-columns:6.5rem 1fr; } }
+
+  /* 観測記録：新旧の対 */
+  .obs .pair{ display:grid; grid-template-columns:1fr 1fr; gap:1rem; }
+  .obs figure{ margin:0; }
+  .obs figure img{ width:100%; aspect-ratio:3/4; object-fit:cover; box-shadow:0 30px 70px -30px rgba(0,0,0,.7); }
+  .obs figcaption{ font-family:var(--latin); text-transform:uppercase; letter-spacing:.24em; font-size:.6rem; color:#8f95a4; margin-top:.7rem; text-align:center; }
+  .obs .newph{ aspect-ratio:3/4; border:1px dashed rgba(255,255,255,.26); display:grid; place-content:center; text-align:center; color:#7f8593; font-size:.82rem; letter-spacing:.12em; line-height:1.8; }
+  .obs .record{ font-family:var(--mincho); font-size:1.02rem; line-height:2.2; color:var(--deep-ink); margin:1.5rem 0 0; letter-spacing:.05em; }
+
+  /* 龍王について */
+  .about{ text-align:center; }
+  .about img.logo{ width:132px; height:auto; margin:0 auto 1.6rem; }
+  .about .yurai{ max-width:33rem; margin:0 auto; font-family:var(--mincho); font-size:1.02rem; line-height:2.4; color:var(--ink-soft); letter-spacing:.06em; }
+
+  /* 注文 */
+  .order{ background:var(--paper-2); }
+  .form{ max-width:38rem; margin-top:.5rem; }
+  .frow{ display:grid; grid-template-columns:1fr 1fr; gap:1.1rem; }
+  .field{ display:grid; gap:.4rem; margin-bottom:1.1rem; }
+  .field.full{ grid-column:1/-1; }
+  .field label{ font-size:.76rem; letter-spacing:.14em; color:var(--ink-soft); }
+  .field input,.field select,.field textarea{ font-family:var(--gothic); font-size:.95rem; color:var(--ink); background:var(--paper); border:1px solid var(--hair-2); padding:.7rem .8rem; }
+  .field textarea{ resize:vertical; }
+  .fnote{ margin-top:1.3rem; font-size:.82rem; color:var(--ink-soft); line-height:1.9; }
+  .fnote b{ color:var(--ink); font-weight:400; }
+  @media (max-width:600px){ .frow{ grid-template-columns:1fr; } }
+
+  footer.f{ background:var(--deep); color:#a7adba; padding:3.4rem 0; }
+  footer.f .row{ max-width:var(--wrap); margin:0 auto; padding:0 7vw; display:flex; justify-content:space-between; gap:1.4rem; flex-wrap:wrap; align-items:center; }
+  footer.f img{ height:40px; width:auto; }
+  footer.f a{ color:#a7adba; text-decoration:none; font-size:.76rem; letter-spacing:.12em; }
+  footer.f a:hover{ color:#fff; }
+  footer.f .en{ width:100%; font-family:var(--latin); font-style:italic; font-size:.78rem; color:#767c8b; border-top:1px solid rgba(255,255,255,.1); padding-top:1.3rem; margin-top:.4rem; }
+
+  .rise{ opacity:0; transform:translateY(20px); transition:opacity 1.1s ease,transform 1.1s ease; }
+  .rise.seen{ opacity:1; transform:none; }
+  @media (prefers-reduced-motion:reduce){ .rise{ opacity:1; transform:none; transition:none; } }
+
+  @media (max-width:560px){
+    .wrap{ padding:0 6vw; }
+    .hero{ height:84svh; }
+    .hero .copy{ right:7vw; top:9%; }
+    .hero .copy .vtext{ letter-spacing:.22em; height:auto; max-height:none; }
+    .band{ padding:clamp(3rem,11vw,5rem) 0; }
+    .plate{ height:70svh; }
+    .obs .pair{ gap:.6rem; }
+    .price{ font-size:2rem; }
+    nav.bar .row{ gap:.8rem; }
+    .bm .tt{ font-size:1rem; letter-spacing:.24em; }
+  }
+  .mock{ position:fixed; left:50%; bottom:12px; transform:translateX(-50%); z-index:50; font-size:.62rem; letter-spacing:.16em; color:var(--ink-faint); background:color-mix(in srgb,var(--paper) 84%,transparent); border:1px solid var(--hair); padding:.3rem .8rem; border-radius:2px; text-transform:uppercase; backdrop-filter:blur(4px); }
+</style>
+<style>
+  /* English page */
+  .ryuoh{ font-family:"Helvetica Neue",Arial,var(--gothic); letter-spacing:.01em; line-height:1.75; }
+  h1,h2,h3{ font-family:var(--latin); letter-spacing:.03em; }
+  .creed .lead,.creed .creed-sub,.orderguide .og b,.shishu-cta b,.kititem .nm,.longitem .lnm,.obs .record,.about .yurai{ font-family:var(--latin); letter-spacing:.03em; }
+  .hero .foot .ja{ font-family:var(--latin); letter-spacing:.08em; }
+  [lang="ja"]{ font-family:var(--mincho); }
+  table.size tbody th{ text-transform:none; font-family:var(--latin); font-size:.72rem; letter-spacing:.06em; white-space:nowrap; padding-right:1rem; vertical-align:top; }
+  nav.bar a.lang{ color:var(--ink-soft); text-decoration:none; font-size:.76rem; letter-spacing:.1em; border:1px solid var(--hair-2); padding:.2rem .55rem; border-radius:3px; }
+  nav.bar a.lang:hover{ color:var(--ink); border-color:var(--navy); }
+  nav.bar a.lang,nav.bar .btn,.bm .tt{ white-space:nowrap; }
+  @media (max-width:560px){ nav.bar .btn{ padding:.55rem .9rem; letter-spacing:.12em; } }
+</style>
+</head>
+<body>
+
+<div class="ryuoh" lang="en">
+
+  <nav class="bar"><div class="row">
+    <a class="bm" href="#top"><img src="../images/ryuuou_logo.png" alt="RYU-OH logo"><span class="tt" lang="ja">龍王</span></a>
+    <div class="links">
+      <a class="lk" href="#dogi">Gi</a>
+      <a class="lk" href="#hakama">Hakama</a>
+      <a class="lk" href="#kit">Equipment</a>
+      <a class="lk" href="#embroidery">Embroidery</a>
+      <a class="lk" href="#about">About</a>
+      <a class="lang" href="../" lang="ja" hreflang="ja">日本語</a>
+      <a class="btn" href="#order">Order</a>
+    </div>
+  </div></nav>
+
+  <!-- HERO -->
+  <header id="top" class="hero">
+    <img src="../images/hero-spread.jpg" alt="A white aikido gi, worn in practice for over a year, spread out on a tatami mat">
+    <div class="scrim"></div>
+    <div class="copy" lang="ja"><div class="vtext">身につける、<br>　　時を刻む…</div></div>
+    <div class="foot">
+      <div class="en">Aikido — RYU-OH</div>
+      <div class="ja">Aikido gear from Japan</div>
+    </div>
+    <div class="scrollcue">scroll</div>
+  </header>
+
+  <!-- Creed -->
+  <section class="creed"><div class="wrap rise">
+    <span class="eyebrow">A tool for the practice</span>
+    <p class="lead">What remains are the marks of practice.</p>
+    <p class="creed-sub">A tool reflects time.</p>
+    <div class="marks">
+      <span>Aikikai-approved mark</span>
+      <span>100% cotton gi</span>
+      <span>Official RYU-OH store</span>
+      <span>Ships worldwide</span>
+    </div>
+  </div></section>
+
+  <!-- Gi -->
+  <section id="dogi" class="band"><div class="wrap">
+    <div class="ed">
+      <div class="art rise gallery">
+        <div class="gmain"><img id="dogi-main" src="../images/dogi-g1.jpg" alt="RYU-OH single-weave aikido gi, folded"></div>
+        <div class="gthumbs">
+          <img class="gt on" src="../images/dogi-g1.jpg" alt="Folded">
+          <img class="gt" src="../images/dogi-g2.jpg" alt="Jacket and trousers">
+          <img class="gt" src="../images/dogi-g3.jpg" alt="Back">
+          <img class="gt" src="../images/dogi-g4.jpg" alt="Jacket">
+          <img class="gt" src="../images/dogi-g5.jpg" alt="Trousers">
+        </div>
+        <div class="cap"><span class="vtext" lang="ja">晒一重</span></div>
+      </div>
+      <div class="txt rise">
+        <span class="eyebrow">Keiko-gi — <span lang="ja">道衣</span></span>
+        <h2>Single-weave aikido gi</h2>
+        <p class="desc">100% cotton, bleached. Jacket and trousers set. The back has no centre seam, so nothing gets in the way of your ukemi (break-falls). Durable, and light enough to wear in every season — the basic gi for daily practice.<span style="color:var(--ink-faint);"> (Aikikai-approved mark / sewn outside Japan)</span></p>
+        <div class="price">¥8,880<small>– (jacket &amp; trousers, no belt / tax incl.)</small></div>
+        <p class="subnote">Sizes up to 3: ¥8,880 / sizes 4–6: ¥9,870. White belt: +¥660. Prices in Japanese yen.</p>
+
+        <div class="sizewrap">
+          <table class="size">
+            <thead><tr><th>Size</th><th>Height (cm)</th><th>A / B / C (cm)</th></tr></thead>
+            <tbody>
+              <tr><td>000</td><td class="n">100–120</td><td class="n">44/50/55</td></tr>
+              <tr><td>0</td><td class="n">130–140</td><td class="n">58/58/69</td></tr>
+              <tr><td>1</td><td class="n">140–150</td><td class="n">65/62/76</td></tr>
+              <tr><td>2</td><td class="n">150–160</td><td class="n">72/66/83</td></tr>
+              <tr><td>3</td><td class="n">160–170</td><td class="n">79/70/90</td></tr>
+              <tr><td>4</td><td class="n">170–180</td><td class="n">86/74/97</td></tr>
+              <tr><td>5</td><td class="n">180–190</td><td class="n">93/78/104</td></tr>
+              <tr><td>6</td><td class="n">190–</td><td class="n">100/82/111</td></tr>
+            </tbody>
+          </table>
+          <div>
+          <div class="diagram" aria-label="How the gi is measured: A jacket length, B sleeve length from centre back, C trouser length">
+            <svg viewBox="-36 -24 424 528" role="img" aria-labelledby="dgt"><title id="dgt">Gi measurements (A jacket length, B sleeve length, C trouser length)</title>
+              <g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" opacity="0.72">
+                <polygon points="373.914,75.611 281.895,82.53 264.599,103.286 268.749,229.206 109.619,229.897 113.771,103.978 97.166,84.605 4.455,75.611 4.455,27.872 161.509,20.953 173.271,7.116 205.098,7.116 213.4,20.953 373.914,27.872 "/>
+                <polyline points="173.295,8.583 186.312,76.514 178.99,105.395 161.509,20.953 "/>
+                <polyline points="203.791,8.311 148.479,227.883 161.927,231.67 213.4,20.953 "/>
+                <rect x="156.309" y="203.497" transform="matrix(-0.9716 -0.2366 0.2366 -0.9716 267.4042 448.0251)" width="8.541" height="8.948"/>
+                <rect x="153.545" y="214.538" transform="matrix(-0.9716 -0.2365 0.2365 -0.9716 259.3473 469.1387)" width="8.542" height="8.948"/>
+                <rect x="117" y="256.02" width="142" height="226"/>
+                <line x1="188" y1="331.02" x2="188" y2="482.02"/>
+                <line x1="117.5" y1="267.52" x2="258.5" y2="267.52" stroke-dasharray="3"/>
+              </g>
+              <g class="dim" fill="none" stroke-width="1.6">
+                <line x1="4.379" y1="3.941" x2="4.379" y2="232.539"/>
+                <line x1="0" y1="7.883" x2="188.309" y2="7.883"/><line x1="188.309" y1="0" x2="188.309" y2="12.262"/>
+                <line x1="4.379" y1="252.941" x2="4.379" y2="486.539"/>
+                <line x1="0" y1="229.474" x2="107.73" y2="229.474" stroke-dasharray="3"/>
+                <line x1="0" y1="255.883" x2="188.309" y2="255.883" stroke-dasharray="3"/>
+                <line x1="0" y1="481.474" x2="154.143" y2="481.474" stroke-dasharray="3"/>
+              </g>
+              <g class="dimt"><text x="-30" y="126">A</text><text x="84" y="-6">B</text><text x="-30" y="378">C</text></g>
+            </svg>
+            <p class="lg"><b>A</b> Jacket length　<b>B</b> Sleeve (from centre back)<br><b>C</b> Trouser length (cm)</p>
+          </div>
+          <a class="obibtn" href="https://ryu-oh.stores.jp/items/6a8d2588c774eb268d692743" target="_blank" rel="noopener">Add a white belt<small>(+¥660)</small></a>
+          </div>
+        </div>
+        <div class="rise" style="margin-top:1.4rem; padding:.9rem 1.1rem; background:var(--paper-2); border:1px solid var(--hair-2); border-left:3px solid var(--navy); border-radius:4px;">
+          <div style="font-family:var(--latin); font-size:.98rem; letter-spacing:.02em;">Jacket or trousers can also be ordered separately <span style="color:var(--ink-soft); font-size:.8rem;">(sizes 1–6)</span></div>
+          <div style="display:flex; flex-wrap:wrap; gap:.45rem 1.5rem; align-items:center; margin-top:.55rem;">
+            <span style="font-size:.85rem;">Jacket only <b style="font-family:var(--gothic); font-variant-numeric:tabular-nums;">¥5,700–¥6,000</b></span>
+            <a class="buy" href="https://ryu-oh.stores.jp/items/6a8e4ca1f76ce748185c6326" target="_blank" rel="noopener">Buy the jacket</a>
+            <span style="font-size:.85rem;">Trousers only <b style="font-family:var(--gothic); font-variant-numeric:tabular-nums;">¥3,600–¥3,900</b></span>
+            <a class="buy" href="https://ryu-oh.stores.jp/items/6a8e4ec2f76ce7571f5c62f6" target="_blank" rel="noopener">Buy the trousers</a>
+          </div>
+        </div>
+        <p style="margin-top:1.6rem;"><a class="btn" href="https://ryu-oh.stores.jp/items/6a87dc4ba078915f978a50f0" target="_blank" rel="noopener">Buy the gi</a></p>
+        <div class="shishu-cta rise">
+          <div><b>Your name, embroidered</b><p>We can embroider your name below the collar. For orders from outside Japan, please ask us first.</p></div>
+          <a class="btn ghost" href="#embroidery">About embroidery ›</a>
+        </div>
+      </div>
+    </div>
+  </div></section>
+
+  <!-- Plate: bokken -->
+  <section class="plate">
+    <img src="../images/bokutou02.jpg" alt="A single bokken (wooden sword) lying on tatami">
+    <div class="scrim"></div>
+    <div class="line"><div class="vtext" lang="ja">間合いを知る。</div><div class="peng">Knowing the distance · ma-ai</div></div>
+  </section>
+
+  <!-- Hakama -->
+  <section id="hakama" class="band"><div class="wrap">
+    <div class="ed rev">
+      <div class="art rise"><img src="../images/hakama-tuujyou-crop.jpg" alt="A folded black aikido hakama"><div class="cap"><span class="vtext" lang="ja">合氣道袴</span></div></div>
+      <div class="txt rise">
+        <span class="eyebrow">Hakama — <span lang="ja">袴</span></span>
+        <h2>Aikido hakama — black</h2>
+        <p class="desc">65% polyester, 35% rayon. Sizes 22–28. The pleats hold their shape and stay crisp through years of practice. Aikikai-approved mark. For summer, a stretch hakama made from Japanese fabric (quick-drying, not see-through) is coming soon.</p>
+        <p class="subnote" style="margin-top:1.4rem;">Sizes 22–24: ¥6,540 / 25–26: ¥7,000 / 27–28: ¥7,770 (tax incl.).</p>
+        <div style="overflow-x:auto; margin-top:1.2rem;">
+          <table class="size">
+            <thead><tr><th>Size</th><th>Length (cm)</th><th>Price</th></tr></thead>
+            <tbody>
+              <tr><td>22</td><td class="n">83</td><td class="n">¥6,540</td></tr>
+              <tr><td>23</td><td class="n">87</td><td class="n">¥6,540</td></tr>
+              <tr><td>24</td><td class="n">91</td><td class="n">¥6,540</td></tr>
+              <tr><td>25</td><td class="n">95</td><td class="n">¥7,000</td></tr>
+              <tr><td>26</td><td class="n">99</td><td class="n">¥7,000</td></tr>
+              <tr><td>27</td><td class="n">102</td><td class="n">¥7,770</td></tr>
+              <tr><td>28</td><td class="n">106</td><td class="n">¥7,770</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="subnote" style="margin-top:.7rem; font-size:.76rem; color:var(--ink-faint);">Length is measured at the back, from below the waist strap to the hem.</p>
+        <p style="margin-top:1.2rem; display:flex; gap:.7rem; flex-wrap:wrap;">
+          <a class="btn" href="https://ryu-oh.stores.jp/items/6a87fafafc29e80bfd45efc4" target="_blank" rel="noopener">Buy the hakama</a>
+        </p>
+        <div class="shishu-cta rise">
+          <div><b>Your name, embroidered</b><p>We can embroider your name on the back plate (koshi-ita). For orders from outside Japan, please ask us first.</p></div>
+          <a class="btn ghost" href="#embroidery">About embroidery ›</a>
+        </div>
+      </div>
+    </div>
+  </div></section>
+
+  <!-- Equipment -->
+  <section id="kit" class="band" style="background:var(--paper-2);"><div class="wrap">
+    <div class="rise" style="text-align:center;">
+      <span class="eyebrow">The tools of keiko</span>
+      <h2 style="font-size:clamp(1.7rem,4vw,2.3rem); margin-top:.6rem;">From gi to weapons and cases.</h2>
+      <p style="color:var(--ink-soft); max-width:34rem; margin:.9rem auto 0;">Everything you need for practice, one piece at a time, under the name RYU-OH.</p>
+    </div>
+    <div class="kit">
+      <div class="kititem rise"><div class="ph"><img src="../images/shiro-obi.jpg" alt="RYU-OH white belt with the Aikikai-approved mark"></div><div class="nm">White belt</div><div class="ds">Add it to your gi. Length by size (size 1: 2.15 m – size 6: 3.15 m). Aikikai-approved mark.</div><div class="pr">+¥660</div><a class="buy" href="https://ryu-oh.stores.jp/items/6a8d2588c774eb268d692743" target="_blank" rel="noopener">Buy</a></div>
+      <div class="kititem rise"><div class="ph"><img src="../images/hakama-nathu.jpg" alt="Summer stretch aikido hakama"></div><div class="nm">Summer stretch hakama</div><div class="ds">Springie® fibre, antibacterial finish. Japanese fabric.</div><div class="pr">¥9,000</div><span class="buy soon">Coming soon</span></div>
+      <div class="kititem rise"><div class="ph"><img src="../images/obi-usute.jpg" alt="RYU-OH thin belt for wearing under the hakama" style="object-position:center bottom;"></div><div class="nm">Thin belt (for under hakama)</div><div class="ds">Less bulk around the waist under the hakama. (The embroidery shown is a sample.)</div><div class="pr">¥1,230</div><a class="buy" href="https://ryu-oh.stores.jp/items/6a880a7f6a8b0d0528af73fa" target="_blank" rel="noopener">Buy</a></div>
+      <div class="kititem rise"><div class="ph"><img src="../images/jyou-c.jpg" alt="Red oak jo (staff)" style="object-position:center bottom;"></div><div class="nm">Jo (staff)</div><div class="ds">Red oak. 4.2 shaku (about 127 cm).</div><div class="pr">¥2,340</div><a class="buy" href="https://ryu-oh.stores.jp/items/6a87ffc149abed0610f674b6" target="_blank" rel="noopener">Buy</a></div>
+      <div class="kititem rise"><div class="ph"><img src="../images/tantou-fit2.jpg" alt="Zelkova tanto (wooden knife)"></div><div class="nm">Tanto (wooden knife)</div><div class="ds">Zelkova (keyaki), light. For tanto-dori practice.</div><div class="pr">¥990</div><a class="buy" href="https://ryu-oh.stores.jp/items/6a8808026cfe5311bc19aa7a" target="_blank" rel="noopener">Buy</a></div>
+    </div>
+
+    <div class="longrow">
+      <div class="longitem rise"><div class="lph"><img src="../images/keyaki-cut.png" alt="Zelkova aikido bokken, full length"></div><div class="lcap"><span class="lnm">Aikido bokken — zelkova</span><span class="lds">Light and supple zelkova. For suburi and kumitachi.</span><span class="lpr">¥2,980</span><a class="buy" href="https://ryu-oh.stores.jp/items/6a8801ca3e0c0611449a3b24" target="_blank" rel="noopener">Buy</a></div></div>
+      <div class="longitem rise"><div class="lph"><img src="../images/kashi-cut.png" alt="Red oak standard bokken, full length"></div><div class="lcap"><span class="lnm">Standard bokken — red oak</span><span class="lds">Standard shape. Hard red oak with a solid weight.</span><span class="lpr">¥3,330</span><a class="buy" href="https://ryu-oh.stores.jp/items/6a8808cc401c311785ceff07" target="_blank" rel="noopener">Buy</a></div></div>
+      <div class="longitem rise"><div class="lph"><img src="../images/bag-cut.png" alt="Shoulder bag with dragonfly pattern that holds a bokken, jo and tanto"></div><div class="lcap"><span class="lnm">Shoulder bag — holds three</span><span class="lds">Carries bokken, jo and tanto together. Dragonfly pattern, canvas, shoulder strap.</span><span class="lpr">¥2,670</span><a class="buy" href="https://ryu-oh.stores.jp/items/6a88043c6396ba0aad7be1df" target="_blank" rel="noopener">Buy</a></div></div>
+    </div>
+  </div></section>
+
+  <!-- Embroidery -->
+  <section id="embroidery" class="band"><div class="wrap">
+    <div class="ed">
+      <div class="art rise"><img src="../images/dougi-eri-str.jpg" style="aspect-ratio:3/4; object-fit:cover; object-position:center 70%;" alt="The gi collar: the name is embroidered vertically, just above the woven logo mark"><div class="cap"><span class="vtext" lang="ja">刺繍</span></div></div>
+      <div class="txt rise">
+        <span class="eyebrow">Embroidery — <span lang="ja">刺繍</span></span>
+        <h2>Your name, in Japanese characters.</h2>
+        <p class="desc">Our maker in Japan embroiders your name vertically by machine.</p>
+        <table class="size" style="margin-top:1.3rem;">
+          <tbody>
+            <tr><th>Position</th><td>Gi: below the collar, just above the logo mark<br>Hakama: lower right of the back plate (koshi-ita)</td></tr>
+            <tr><th>Style</th><td>Kaisho (block) or Gyosho (semi-cursive)</td></tr>
+            <tr><th>Thread</th><td>26 colours, including gold and silver</td></tr>
+            <tr><th>Price</th><td>¥660 for up to 3 characters, +¥110 for each additional character. Gold or silver thread: +20%.</td></tr>
+          </tbody>
+        </table>
+        <p class="subnote" style="margin-top:.8rem; font-size:.78rem;">You can see the colours, styles and positions in our <a href="../shishu.html?item=gi" target="_blank" rel="noopener" style="color:var(--navy);">embroidery preview tool</a> (Japanese interface).</p>
+
+        <h3 style="font-family:var(--latin); font-size:1.25rem; margin-top:2rem;">Ordering embroidery from outside Japan</h3>
+        <p class="desc" style="margin-top:.6rem;">Embroidered items are shipped directly from our maker by EMS, so please ask us first.</p>
+        <div class="orderguide" style="margin-top:1.2rem;">
+          <div class="og"><span class="ogn">1</span><div><b>Send us an inquiry</b><p>Tell us the item, size, the name you want, the style, the thread colour and your country. If you don't have your name in Japanese characters, just write your name and how it is pronounced.</p></div></div>
+          <div class="og"><span class="ogn">2</span><div><b>We check and reply</b><p>We confirm with our maker that it can be sent to your country by EMS, then reply with the total (item, embroidery and EMS shipping), how to pay, and the estimated delivery time.</p></div></div>
+          <div class="og"><span class="ogn">3</span><div><b>Made and shipped from Japan</b><p>After payment, your gi or hakama is embroidered and sent to you by EMS.</p></div></div>
+        </div>
+        <p style="margin-top:1.4rem;"><a class="btn" id="emb-mail" href="mailto:ryuou.aiki@gmail.com?subject=Embroidery%20inquiry%20(RYU-OH)">Send an embroidery inquiry</a></p>
+        <p class="fnote" style="margin-top:.8rem;">Email: ryuou.aiki@gmail.com (English is fine)<br>Embroidered items are made for you, so they cannot be returned or exchanged. Import duties and taxes in your country are paid by the recipient.</p>
+      </div>
+    </div>
+  </div></section>
+
+  <!-- Observation -->
+  <section id="obs" class="obs"><div class="wrap band">
+    <div class="art rise">
+      <div class="pair">
+        <figure><img src="../images/dougi-eri.jpg" alt="The collar of a new gi, with the woven RYU-OH and Aikikai labels"><figcaption>New</figcaption></figure>
+        <figure><img src="../images/dogi-label-vert.jpg" alt="The collar of a gi worn in practice for over a year"><figcaption>Over a year</figcaption></figure>
+      </div>
+    </div>
+    <div class="txt rise">
+      <span class="eyebrow">Observation — time and quality</span>
+      <h2>Time tells the story.</h2>
+      <p class="intro">A new gi, and one worn for more than a year.</p>
+      <p class="record">Washed with plain soap only — no laundry net, no bleach.<br><br>Worn to practice twice a week.</p>
+    </div>
+  </div></section>
+
+  <!-- About -->
+  <section id="about" class="band"><div class="wrap about rise">
+    <img class="logo" src="../images/ryuuou_logo.png" alt="RYU-OH logo: a golden dragon on navy">
+    <p class="yurai">The guardian deity of Aikido is “Ame no Murakumo Kuki Samuhara Ryūō”.<br>With the wish to protect everyone who wears it,<br>we took as our sign the Dragon King who loves and protects all things.<br>— So that those who keep the Way are kept by it.</p>
+  </div></section>
+
+  <!-- Order -->
+  <section id="order" class="order"><div class="wrap band">
+    <div class="rise">
+      <span class="eyebrow">Order — <span lang="ja">ご注文</span></span>
+      <h2 style="font-size:clamp(1.7rem,4vw,2.3rem); margin-top:.6rem;">Your first gi.</h2>
+      <p style="color:var(--ink-soft); margin:.8rem 0 0; max-width:36rem;">Each “Buy” button opens our online shop on STORES, a Japanese shop platform.</p>
+    </div>
+    <div class="orderguide rise">
+      <div class="og"><span class="ogn">1</span><div><b>Choose your item and size</b><p>Please check the size charts carefully. Returns or exchanges because of size are not possible for orders from outside Japan.</p></div></div>
+      <div class="og"><span class="ogn">2</span><div><b>Check out with WorldShopping</b><p>When you visit from outside Japan, a WorldShopping cart appears in the shop (English, Chinese and Korean available). WorldShopping is a purchasing service: it buys the item from us on your behalf, takes your payment and ships it to you. Its service fee and the international shipping are shown in the cart before you pay.</p></div></div>
+      <div class="og"><span class="ogn">3</span><div><b>Delivery</b><p>We send your order to WorldShopping in Japan, and they ship it to your country. Questions about payment and delivery are answered by WorldShopping.</p></div></div>
+    </div>
+    <p class="fnote" style="margin-top:1.6rem;">
+      <b>Embroidery?</b> Please <a href="#embroidery" style="color:var(--navy);">ask us first</a>. Embroidered items are not sold through the WorldShopping cart.<br>
+      <b>Living in Japan?</b> You can order directly in the shop. Shipping within Japan: ¥1,500 (Hokkaido and Okinawa +¥1,000). We ship within 10 days of confirming your order.<br>
+      Questions about our products: ryuou.aiki@gmail.com　／　<a href="https://ryu-oh.stores.jp/tokushoho" target="_blank" rel="noopener">Legal notice (Japanese)</a>
+    </p>
+  </div></section>
+
+  <footer class="f"><div class="row">
+    <img src="../images/ryuuou_logo.png" alt="RYU-OH logo">
+    <div style="display:flex; gap:1.3rem; flex-wrap:wrap;">
+      <a href="#dogi">Gi</a><a href="#hakama">Hakama</a><a href="#kit">Equipment</a><a href="#embroidery">Embroidery</a><a href="#about">About</a><a href="#order">How to order</a><a href="../" lang="ja" hreflang="ja">日本語</a>
+    </div>
+    <div class="en">Good practice to you. — <span lang="ja">よい稽古を…　龍王</span></div>
+  </div></footer>
+
+</div>
+
+<script>
+  (function(){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('seen');io.unobserve(e.target);}});},{threshold:.12});
+    document.querySelectorAll('.rise').forEach(function(el){io.observe(el);});
+    document.querySelectorAll('.gthumbs img').forEach(function(t){
+      t.addEventListener('click',function(){
+        var m=document.getElementById('dogi-main'); if(m){ m.src=t.currentSrc||t.src; }
+        var sibs=t.parentNode.querySelectorAll('img'); for(var i=0;i<sibs.length;i++){ sibs[i].classList.remove('on'); }
+        t.classList.add('on');
+      });
+    });
+    var body=[
+      "Item (gi / hakama):",
+      "Size:",
+      "Name to embroider (Japanese characters, or your name and how it is pronounced):",
+      "Style (Kaisho / Gyosho):",
+      "Thread colour:",
+      "Other items you would like (belt, bokken, etc.):",
+      "Shipping country:",
+      "Your name:",
+      ""
+    ].join("\n");
+    var a=document.getElementById('emb-mail');
+    if(a){ a.href="mailto:ryuou.aiki@gmail.com?subject="+encodeURIComponent("Embroidery inquiry (RYU-OH)")+"&body="+encodeURIComponent(body); }
+  })();
+</script>
+</body>
+</html>
